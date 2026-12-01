@@ -89,7 +89,7 @@ Built for **Hacknova'26**. Reads a student team's Git activity and task board to
 - 🥇 **Top 7% nationwide** in The Ken's Case Competition 2026 (168 teams selected out of 6,183)
 - 🚀 **Top 10 finalist** at the Code The Cause Hackathon 2026
 - 📝 **Winner** of the TECHNO-INNOVA 2024 national technical paper presentation
-- 🎓 **64th state rank** in the MSBTE Diploma Examinations
+- 🎓 **64th state rank** in the MSBTE Diploma Examinations across Maharashtra state
 - 🧠 **460+ DSA problems** solved, and a CodeChef peak rating of 1360
 - 🏫 Taught AI concepts to school students through a community engagement program
 
